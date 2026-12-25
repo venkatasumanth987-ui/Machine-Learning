@@ -8,7 +8,6 @@ My first **Unified Mentor** worksheet explores how array shapes affect multiplic
 
 Cell 8 reshapes `[22, 33, 44]` into a column and creates a row of four threes. Each row of the result contains four copies of the corresponding input value multiplied by three.
 
-[![NumPy code and output showing rows of 66, 99 and 132](https://github.com/user-attachments/assets/d34e119f-6611-46e5-8cea-7454f4a4876e)](./Module_1_worksheet.ipynb)
 
 ```mermaid
 flowchart LR
