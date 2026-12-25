@@ -2,7 +2,9 @@
 
 My first **Unified Mentor** worksheet explores how array shapes affect multiplication, from scaling a vector to computing a matrix product.
 
-[Open the Jupyter notebook](./Module_1_worksheet.ipynb)
+[![Open Notebook](https://img.shields.io/badge/Open_Notebook-26354F?style=for-the-badge&logo=jupyter&logoColor=white)](./Module_1_worksheet.ipynb)
+[![Open in Colab](https://img.shields.io/badge/Open_in_Colab-57418B?style=for-the-badge&logo=googlecolab&logoColor=white)](https://colab.research.google.com/github/venkatasumanth987-ui/Machine-Learning/blob/main/Module_1_worksheet.ipynb)
+[![Run Locally](https://img.shields.io/badge/Run_Locally-1565A7?style=for-the-badge&logo=python&logoColor=white)](#run-locally)
 
 ## Why does this product have 12 values?
 
