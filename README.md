@@ -1,32 +1,79 @@
 # Machine Learning | NumPy and vector operations
 
-My first **Unified Mentor** worksheet explores how array shapes affect multiplication, from scaling a vector to computing a matrix product.
+This Unified Mentor worksheet introduces the NumPy operations behind machine learning calculations. Start with three numbers and see how the shape of an array changes the result of multiplication.
 
 [![Open Notebook](https://img.shields.io/badge/Open_Notebook-26354F?style=for-the-badge&logo=jupyter&logoColor=white)](./Module_1_worksheet.ipynb)
 [![Open in Colab](https://img.shields.io/badge/Open_in_Colab-57418B?style=for-the-badge&logo=googlecolab&logoColor=white)](https://colab.research.google.com/github/venkatasumanth987-ui/Machine-Learning/blob/main/Module_1_worksheet.ipynb)
 [![Run Locally](https://img.shields.io/badge/Run_Locally-1565A7?style=for-the-badge&logo=python&logoColor=white)](#run-locally)
 
-## Why does this product have 12 values?
+## The problem
 
-Cell 8 reshapes `[22, 33, 44]` into a column and creates a row of four threes. Each row of the result contains four copies of the corresponding input value multiplied by three.
+The same three values can produce three products, a single number or a matrix. When working with feature vectors, checking the shape before multiplication helps catch mistakes that can otherwise look like valid results.
 
+## How it works
 
-```mermaid
-flowchart LR
-    A[3 x 1 column] --> C[np.dot]
-    B[1 x 4 row] --> C
-    C --> D[3 x 4 matrix]
+### 1. Create and scale a vector
+
+Import NumPy as `np`. The worksheet first creates two arrays, then reassigns `n1` to the values used below. Run the cells in order so each calculation uses the intended array.
+
+```python
+import numpy as np
+n1 = np.array([22, 33, 44])
+print(n1 + [2, 2, 2])             # [24 35 46]
+print(n1 - [2, 3, 4])             # [20 30 40]
+print(n1 * 25)                    # [550 825 1100]
+print(np.multiply(n1, [11, 12, 13]))  # [242 396 572]
 ```
 
-Try changing the row to `[1, 2, 3, 4]`. The first output row should become `[22, 44, 66, 88]`. Later cells multiply a matrix by its inverse and apply square root, square and exponential functions element by element.
+### 2. Compare a dot product with a matrix product
+
+The shape of `n1` is `(3,)`. Transposing a one-dimensional array leaves its shape unchanged, so `np.dot(n1, n1.T)` returns the sum of squares, **3509**. Reshaping both inputs makes the row and column dimensions explicit.
+
+```python
+a = n1.reshape(3, 1)
+b = np.array([3, 3, 3, 3]).reshape(1, 4)
+print(np.dot(a, b))  # Three rows of four values each
+```
+
+The first row contains four copies of 66. Change the second input to `[1, 2, 3, 4]` and the first row becomes `[22, 44, 66, 88]`.
+
+## Languages and tools
+
+| Tool | Role |
+| --- | --- |
+| Python | Runs the worksheet cells. |
+| NumPy | Creates arrays and performs vector and matrix operations. |
+| JupyterLab or Google Colab | Runs the notebook interactively. |
+
+## Project structure
+
+```text
+Machine-Learning/
+└── Module_1_worksheet.ipynb
+    ├── Array creation and arithmetic
+    ├── Reshaping and dot products
+    └── Matrix inverse and element-wise functions
+```
 
 ## Run locally
 
-From the repository folder, install NumPy and JupyterLab in a Python environment, then open the worksheet.
+Use Python 3 in a virtual environment, or open the notebook with the Colab button.
 
-```sh
+```bash
+git clone https://github.com/venkatasumanth987-ui/Machine-Learning.git
+cd Machine-Learning
 python -m pip install numpy jupyterlab
 python -m jupyterlab Module_1_worksheet.ipynb
 ```
 
-Run the cells in order so that later exercises can use the arrays defined at the beginning.
+## Notes and resources
+
+The final exercises use `np.linalg.inv` to invert a square matrix and `np.round` to display its product with the inverse as an identity matrix. Try `np.sqrt`, `np.square` and `np.exp` on the same matrix to see how each function acts on individual entries.
+
+The worksheet comment lists 3059 for the dot product. The arithmetic gives `484 + 1089 + 1936 = 3509`.
+
+## About the author
+
+**[B Venkata Sumanth](https://github.com/venkatasumanth987-ui)**
+
+I work on data analytics, machine learning and web applications. I enjoy turning a practical question into a project that others can run, explore and learn from.
