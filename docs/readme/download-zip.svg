@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="195" height="60" viewBox="0 0 156 48" role="img" aria-label="Download ZIP">
+  <title>Download ZIP</title>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="0.75"><stop stop-color="#183b3a"/><stop offset="1" stop-color="#11252d"/></linearGradient>
+  </defs>
+  <rect x=".5" y="1" width="155" height="46" rx="11" stroke="#47877c" fill="url(#bg)"/>
+  <g fill="none" stroke="#8ae3c6" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1">
+    <path d="M25 12v15m-6-6 6 6 6-6M14 28v5h22v-5" stroke-width="2.6"/>
+  </g>
+  <text x="44" y="29" font-family="Segoe UI,Arial,sans-serif" font-weight="700" font-size="15" fill="#fff" textLength="98" lengthAdjust="spacingAndGlyphs">Download ZIP</text>
+</svg>

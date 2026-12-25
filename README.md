@@ -4,6 +4,7 @@ This Unified Mentor worksheet introduces the NumPy operations behind machine lea
 
 [![Open Notebook](./docs/readme/open-notebook.svg)](./Module_1_worksheet.ipynb)
 [![Open in Colab](./docs/readme/open-in-colab.svg)](https://colab.research.google.com/github/venkatasumanth987-ui/Machine-Learning/blob/main/Module_1_worksheet.ipynb)
+[![Download ZIP](./docs/readme/download-zip.svg)](https://github.com/venkatasumanth987-ui/Machine-Learning/archive/refs/heads/main.zip)
 
 ## The problem
 
