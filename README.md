@@ -2,9 +2,9 @@
 
 This Unified Mentor worksheet introduces the NumPy operations behind machine learning calculations. Start with three numbers and see how the shape of an array changes the result of multiplication.
 
-[![Open Notebook](./docs/readme/open-notebook.svg)](./Module_1_worksheet.ipynb)
-[![Open in Colab](./docs/readme/open-in-colab.svg)](https://colab.research.google.com/github/venkatasumanth987-ui/Machine-Learning/blob/main/Module_1_worksheet.ipynb)
-[![Download ZIP](./docs/readme/download-zip.svg)](https://github.com/venkatasumanth987-ui/Machine-Learning/archive/refs/heads/main.zip)
+[![Open Notebook](https://github.com/venkatasumanth987-ui/Machine-Learning/raw/1c9be403075218b651157444401d0fdc8b99e68b/docs/readme/open-notebook.svg)](./Module_1_worksheet.ipynb)
+[![Open in Colab](https://github.com/venkatasumanth987-ui/Machine-Learning/raw/1c9be403075218b651157444401d0fdc8b99e68b/docs/readme/open-in-colab.svg)](https://colab.research.google.com/github/venkatasumanth987-ui/Machine-Learning/blob/main/Module_1_worksheet.ipynb)
+[![Download ZIP](https://github.com/venkatasumanth987-ui/Machine-Learning/raw/1c9be403075218b651157444401d0fdc8b99e68b/docs/readme/download-zip.svg)](https://github.com/venkatasumanth987-ui/Machine-Learning/archive/refs/heads/main.zip)
 
 ## The problem
 
